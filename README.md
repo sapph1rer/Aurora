@@ -24,11 +24,12 @@ aurora pkg install libsdl2-2.0-0       # add Ubuntu 24.04 packages to Aurora's L
 | **BeamNG.drive** (Linux build, Vulkan + CEF/Chromium UI, FMOD) | plays: menus 60 fps, ~85–140 fps in a map |
 | **re3** (GTA III, OpenGL + OpenAL) | plays |
 | **beaterCore** (Rust, winit + OpenGL) | ~762 fps vs ~700 fps for the native Windows build |
-| **wgpu / Vulkan** apps (mcview), vkcube, vulkaninfo | run |
+| **wgpu / Vulkan** apps, vkcube, vulkaninfo | run |
 | bash, perl, coreutils, grep, sed, tar, dpkg from Ubuntu 24.04 | run |
 | **GTA V Xbox 360 recompilation** (gtav-recomp) | boots into gameplay with a controller, ~95 fps |
 
-Tested on Windows 11 with an RTX 5060. 32-bit (i386) programs are in progress.
+Performance testing with an Intel Core i5-14400F and an RTX 5060 8GB on Windows 11 .
+(i386) programs are in progress.
 
 ## Features
 
